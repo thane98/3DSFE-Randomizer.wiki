@@ -6,8 +6,8 @@
 # Usage
 Precompiled binaries may be downloaded from the releases section of the repository. Alternatively, you can build the project from the source code.
 - Release Builds (Not available at this time)
-- Building
+- Building (Not available at this time)
 
 For instructions on randomizing, please consult the following pages:
-- Randomizing Your Game
-- Additional Features
+- Randomizing Your Game (Not available at this time)
+- Additional Features (Not available at this time)
